@@ -3,4 +3,4 @@
 library(mgcv)
 library(tidyr)
 dat <- mtcars
-gam(formula = disp-mpg, data = mtcars)
+model_disp_mpg <- gam(formula = disp-mpg, data = mtcars)
